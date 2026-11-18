@@ -20,14 +20,14 @@ Four decisions that sit at the front of every claude interaction
 
 ## 3. Output Evaluation & Validating
 
+discernment is how you review; diligence is why you must.
+
 - discernment | accuracy, completeness, fitness | check against 1. requirements, 2. source material, 3. professional standards | stakes calibration | a three-way triage
 - hallucinations, inconsistencies & bias
 - fact-checking & grounding | permission to not know, source restriction, auditable citation, quote-grounding
 - diligence: when review is non-negotiable | risk thresholds 1. stakes 2. reversibility 3. audience 4. regulatory exposure
 - editing & adapting for audience | clarity, tone, formatting
 - choosing output formats | inline, artifact, structured
-
-discernment is how you review; diligence is why you must.
 
 ## 4. Workflow Integration & Solution Design
 
@@ -37,7 +37,7 @@ decide which step to delegate to claude
 - research, planning & process optimization | using claude
 - solution design, development & iteration | using claude
 - delegation mapping | for each workflow step, decide who owns it: AI, a human, or both together.
-- communicating value & limitations | of claude to stakeholders
+- communicating values & limitations | of claude to stakeholders
 
 ## 5. Configuration & Knowledge Management
 
