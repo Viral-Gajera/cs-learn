@@ -44,12 +44,18 @@
 
 ## Accelerators & IP Contribution
 
----
+- Packaging for Reuse | parameterized agent template, configurable MCP server, portable eval test suite
+- Contributing Back | claude cookbook - reference pattern implementations
+- Requirements & Lifecycle | business requirements to functional and infrastructure requirements
 
-Comparing it to github copilot
+- Deployment & Versioning | Claude API, AWS, Amazon Bedrock, Legacy, Vertex AI, Microsoft Foundry | model = "claude-haiku-4-5-20251001"
+- Comparing Platforms | latency, compliance, cost
+- Trust Boundaries | Least privilege
+
+## Comparing it to github copilot
 
 1. AGENTS.md | CLAUDE.md
-2. copilot-instructions.md | CLAUDE.md
+2. copilot-instructions.md
 3. custom.agent.md
 4. custom.instructions.md
 5. custom.skill.md | SKILL.md
